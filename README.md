@@ -15,7 +15,7 @@ Mechanical Engineering student at the **Budapest University of Technology and Ec
 | [Maze Solver](https://github.com/abdy-007/my-projects#maze-solver) | Navigates a maze on its own | Arduino, 3 ultrasonic sensors, PID |
 | [Autonomous Sumo Bot](https://github.com/abdy-007/my-projects#autonomous-sumo-bot) | Finds and tracks an opponent with a radar-style sensor sweep | Arduino, ultrasonic sensor on a servo |
 | [Smart Irrigation System](https://github.com/abdy-007/my-projects#smart-irrigation-system) | Waters a plant when the soil gets dry | Arduino Mega, soil-moisture sensor, pump |
-| [Pi-Server](https://github.com/abdy-007/pi-flutter-django-server) | Flutter Web + Django REST API, cross-built and deployed to a Raspberry Pi | Docker, Nginx, Gunicorn, Python |
+| [Dorm Committee Server](https://github.com/abdy-007/pi-flutter-django-server) | Task tracker for my dormitory committee, deployed on a Raspberry Pi | Flutter, Django, Docker, Nginx |
 | [Pico W Web Server](https://github.com/abdy-007/my-projects#raspberry-pi-projects) | Switches room lighting from any browser on the local network | Raspberry Pi Pico W, HTTP |
 
 All projects with photos: **[my-projects](https://github.com/abdy-007/my-projects)**
