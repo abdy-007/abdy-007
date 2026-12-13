@@ -24,7 +24,7 @@ All projects with photos: **[my-projects](https://github.com/abdy-007/my-project
 
 - **Programming:** C++ (Arduino), Python, MATLAB, Serial/UART, HTTP
 - **Hardware:** Arduino Uno/Nano/Mega, Raspberry Pi 4 and Pico W, ultrasonic, IR and soil-moisture sensors, L298N motor drivers, HC-05 Bluetooth, soldering
-- **Tools:** Git/GitHub, Linux, Docker, Arduino IDE, AutoCAD, SketchUp, 3D printing, laser cutting
+- **Tools:** Git/GitHub, Linux, Docker, Arduino IDE, SketchUp, 3D printing, laser cutting
 
 **Languages:** English, German (basic), Turkmen, Turkish, Russian
 
